@@ -1,0 +1,32 @@
+# AuctionPlugin — настройки
+
+# Срок жизни лота (в днях)
+lot-days: 2
+
+# Комиссия с продажи в процентах (0 = продавец получает всю сумму)
+sale-fee-percent: 0
+
+# Минимальная цена лота
+min-price: 1
+
+# Максимум активных лотов у одного игрока
+max-lots-per-player: 10
+
+# Экономика
+economy:
+  start-balance: 500
+
+messages:
+  prefix: "&8[&bАукцион&8] &r"
+  listed: "&aПредмет выставлен за &6{price}$&a. Снятие лота: /ah mail"
+  sold-to-you: "&aТы купил предмет за &6{price}$&a."
+  item-sold: "&8[&bАукцион&8] &e{buyer} &aкупил твой предмет за &6{price}$&a!"
+  lot-expired: "&8[&bАукцион&8] &7Срок лота вышел — предмет ждёт тебя в &e/ah mail"
+  not-enough-money: "&cНе хватает денег. Нужно &e{need}$&c, у тебя &e{have}$&c."
+  empty-hand: "&cВозьми предмет в руку."
+  bad-price: "&cЦена должна быть числом от &e{min}$&c."
+  lot-limit: "&cУ тебя уже максимум лотов (&e{max}&c)."
+  inventory-full: "&cОсвободи место в инвентаре."
+  mail-empty: "&7Почта пуста."
+  no-permission: "&cНет прав."
+  reloaded: "&aКонфиг перезагружен."

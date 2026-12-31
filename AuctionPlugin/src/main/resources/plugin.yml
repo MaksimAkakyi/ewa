@@ -1,0 +1,15 @@
+name: AuctionPlugin
+version: '${version}'
+main: ru.maksim.auction.AuctionPlugin
+api-version: '1.21'
+author: maksim
+description: Аукцион (/ah) — продажа предметов, лоты живут 2 дня
+commands:
+  ah:
+    description: Аукцион
+    usage: /ah [sell <цена> | mail | reload]
+    aliases: [auction, аукцион]
+permissions:
+  ah.admin:
+    description: Перезагрузка конфига
+    default: op
