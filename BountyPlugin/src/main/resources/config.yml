@@ -1,0 +1,30 @@
+# BountyPlugin — настройки
+
+# Экономика (встроенная)
+economy:
+  start-balance: 500      # стартовый баланс нового игрока
+  min-bounty: 10          # минимальная сумма контракта
+
+# Комиссия при отмене своего контракта (в процентах от суммы)
+remove-fee-percent: 10
+
+# Лимит: сколько контрактов может держать один заказчик
+max-bounties-per-placer: 1
+
+# Сообщения о выполнении контракта: CHAT, ACTIONBAR, TITLE (через запятую — можно несколько)
+notify: "CHAT, TITLE"
+
+messages:
+  prefix: "&8[&6Охота&8] &r"
+  bounty-set: "&aКонтракт на &e{target} &aоформлен на &6{amount}$&a."
+  bounty-added: "&aТы добавил &6{amount}$ &aк контракту на &e{target}&a. Итого: &6{total}$&a."
+  bounty-remove: "&aКонтракт на &e{target} &aотменён. Возвращено &6{refund}$&a (комиссия &7{fee}$&a)."
+  bounty-list-empty: "&7Активных контрактов нет."
+  not-enough-money: "&cНе хватает денег. Нужно &e{need}$&c, у тебя &e{have}$&c."
+  self-bounty: "&cНельзя назначить награду за себя."
+  player-not-found: "&cИгрок &e{player} &cне найден."
+  min-bounty: "&cМинимальная сумма контракта: &e{min}$&c."
+  no-permission: "&cНет прав."
+  bounty-claimed-chat: "&6Охота&8» &e{killer} &aвыполнил контракт на &e{target} &aи получил &6{amount}$&a!"
+  bounty-claimed-title: "&6КОНТРАКТ ВЫПОЛНЕН"
+  bounty-claimed-subtitle: "&a+{amount}$ за голову {target}"

@@ -1,0 +1,49 @@
+name: BountyPlugin
+version: '1.0.0'
+main: ru.maksim.bounty.BountyPlugin
+api-version: '1.21'
+author: maksim
+description: Контракты на головы игроков (награда за убийство)
+commands:
+  bounty:
+    description: Управление контрактами (охота за головами)
+    usage: /bounty <set|remove|list|reload>
+permissions:
+  bounty.use:
+    description: Ставить контракты и смотреть список (все игроки)
+    default: true
+  bounty.remove:
+    description: Отменить СВОЙ контракт (комиссия по конфигу)
+    default: true
+  bounty.admin:
+    description: Отмена любых контрактов без комиссии, перезагрузка конфига
+    default: op
+  # Скрыть служебные команды от обычных игроков (доступ только у оператора)
+  bukkit.command.plugins:
+    default: op
+  bukkit.command.version:
+    default: op
+  bukkit.command.reload:
+    default: op
+  bukkit.command.spark:
+    default: op
+  paper.command.paper:
+    default: op
+  paper.command.tps:
+    default: op
+  paper.command.mspt:
+    default: op
+  paper.command.tick:
+    default: op
+  paper.command.debug:
+    default: op
+  spark:
+    default: op
+  spark.profiler:
+    default: op
+  spark.tps:
+    default: op
+  spark.gc:
+    default: op
+  spark.heap:
+    default: op
